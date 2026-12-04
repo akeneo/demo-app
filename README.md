@@ -1,5 +1,8 @@
 # demo-app
 
+> [!WARNING]
+> This project was decommissioned in December 2026. It is no longer maintained or deployed.
+
 [![CircleCI](https://circleci.com/gh/akeneo/demo-app/tree/main.svg?style=svg&circle-token=897c5b9459e4ab537f5b8f10096ff395a18fa87b)](https://circleci.com/gh/akeneo/demo-app/tree/main)
 
 ## Development
